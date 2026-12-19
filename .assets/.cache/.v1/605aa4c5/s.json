@@ -1,1 +1,1 @@
-{"run":"50468583380","url":"","port":"","health":"","restarts":0,"up":20714,"ts":1797691780,"status":"running","err":"","next":"MateusC7/assets-605aa4c5","next_ts":1797691780}
+{"run":"50468583380","url":"","port":"","health":"","restarts":0,"up":21010,"ts":1797692076,"status":"stopped","err":"Traceback (most recent call last):","next":"MateusC7/assets-605aa4c5","next_ts":1797691780}
